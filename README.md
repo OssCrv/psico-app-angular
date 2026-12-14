@@ -1,4 +1,4 @@
-# psico-app-front — Clinic & Therapist Reservation Frontend
+# psico-app-angular — Clinic & Therapist Reservation Frontend
 
 Frontend client application built with **TypeScript** for the **[psico-app](https://github.com/OssCrv/psico-app)** clinic and therapist reservation platform.
 
