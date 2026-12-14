@@ -1,3 +1,27 @@
+# psico-app-front — Clinic & Therapist Reservation Frontend
+
+Frontend client application built with **TypeScript** for the **[psico-app](https://github.com/OssCrv/psico-app)** clinic and therapist reservation platform.
+
+## Overview
+
+Provides the user interface for appointment scheduling, user access, and role-based workflows, connecting to the Spring Boot REST API backend.
+
+## Tech Stack
+
+- **Language:** TypeScript, HTML, CSS
+
+## Related Repositories
+
+- **Backend REST API (Java / Spring Boot):** [psico-app](https://github.com/OssCrv/psico-app)
+- **Database Schema & SQL Scripts:** [psico-app-db](https://github.com/OssCrv/psico-app-db)
+
+## Author
+
+**Ossman Carvajal** — [LinkedIn](https://linkedin.com/in/carvajalossman) · `carvajalossman@gmail.com`
+
+
+## Español
+
 # FrontendPsicoApp
 
 Este proyecto fue generado con [Angular CLI](https://github.com/angular/angular-cli) versión 20.3.7 y ofrece un panel administrativo para gestionar la información del backend `psico-app`.
